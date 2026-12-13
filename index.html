@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل عملي AI التفاعلي — Python فقط</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">انتقل للمحتوى الرئيسي</a>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">Py</div>
+        <div class="brand-text">
+          <h1>مرجع عملي AI التفاعلي</h1>
+          <p>Python فقط · شرح سطر بسطر · محرر كود حي · محاكي شفوي</p>
+        </div>
+      </div>
+
+      <div class="header-status">
+        <div id="pyodide-pill" class="engine-pill engine-idle" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="pyodide-pill-text">محرك Python جاهز للتشغيل</span>
+        </div>
+        <div id="progress-pill" class="progress-pill" title="تقدّمك في التمارين والأسئلة العملية">
+          <span id="progress-text">0 / 9 مكتمل</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="الأقسام الرئيسية">
+      <div class="nav-inner" role="tablist">
+        <button class="nav-tab active" role="tab" aria-selected="true" data-view="overview" id="tab-overview">
+          نظرة عامة على الامتحان
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-view="practical" id="tab-practical">
+          الأسئلة العملية والكود (3)
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-view="oral" id="tab-oral">
+          الأسئلة الشفوية والمقترحة (27)
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-view="quiz" id="tab-quiz">
+          محاكي الشفوي (اختبر نفسك)
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-container" tabindex="-1">
+    <!-- Dynamic content rendered by app.js -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>امتحان عملي AI — لغة Python فقط (بدون JavaScript)</span>
+      <button id="reset-progress-btn" class="text-btn" type="button">إعادة ضبط التقدّم</button>
+    </div>
+  </footer>
+
+  <script src="data-practical.js"></script>
+  <script src="data-oral.js"></script>
+  <script src="pyodide-runner.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
